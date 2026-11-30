@@ -1,0 +1,26 @@
+name: csbm-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.13
+  - numpy=1.26.4
+  - scipy=1.17.1
+  - pandas=3.0.2
+  - pyarrow=23.0.1
+  - matplotlib=3.10.8
+  - pymc=5.25.1
+  - tqdm=4.67.3
+  - multiprocess
+  - libboost-headers
+  - pytest
+  - pip
+  - setuptools=75.8.2
+  - wheel=0.45.1
+  - pip:
+      - "particles[extra]==0.4"
+      - "cmake==3.31.10"
+      - "pybind11==2.13.6"
+      - "scikit-build==0.19.0"
+      - "hatchling"
+      - "editables"

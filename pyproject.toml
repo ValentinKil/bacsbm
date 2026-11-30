@@ -1,0 +1,29 @@
+[project]
+name = "csbm"
+dynamic = ["version"]
+requires-python = "~=3.12"
+dependencies = [
+    "numpy",
+    "particles",
+    "pymc>=5",
+    "scipy",
+    "tqdm",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = ["csbm/*", "baselines/*"]
+
+[tool.hatch.version]
+path = "csbm/__init__.py"
+
+[tool.ruff]
+extend-include = ["*.ipynb"]
+
+[tool.ruff.lint]
+fixable = ["I001", "F401"]
+ignore = ["E731", "E741", "F722"]
+select = ["E", "F", "I001"]
