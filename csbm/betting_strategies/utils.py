@@ -194,7 +194,8 @@ def root_or_boundary_fallback(
             np.isfinite(grad_u[failed])
         ):
             raise ValueError(
-                f"{strategy_name} root solver failed with non-finite boundary gradients."
+                f"{strategy_name} root solver failed "
+                "with non-finite boundary gradients."
             )
         lam[failed] = np.where(grad_l[failed] > 0.0, lam_u[failed], lam_l[failed])
 

@@ -5,7 +5,13 @@ from particles import distributions as dists
 
 from ...utils import maybe_tqdm
 from ..oracle import bs_oracle_bernoulli
-from ..utils import finalize_lam_star, lambda_bounds, validate_c_trunc, validate_m_grid, validate_x
+from ..utils import (
+    finalize_lam_star,
+    lambda_bounds,
+    validate_c_trunc,
+    validate_m_grid,
+    validate_x,
+)
 
 
 def bs_beta_bernoulli(
